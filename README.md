@@ -15,7 +15,7 @@
 ```python
 class Benz:
     name = "Ebenezer C. Danila"
-    role = "4th-Year BSIS Student | Major in Business Analytics (Silver Medalist)"
+    role = "4th-Year BSIS Student | Major in Business Analytics (Silver Medalist, AY 2024–2025)"
     university = "West Visayas State University – CICT"
     location = "Iloilo City, Philippines"
     focus = ["Data & Business Analytics", "Power BI & SQL", "Enterprise ERP Workflows"]
@@ -23,7 +23,7 @@ class Benz:
     availability = "486-Hr Data Analytics Internship (Jan 6 – Apr 16, 2027)"
 ```
 
-I turn messy municipal, e-commerce, and enterprise ERP datasets into auditable PostgreSQL schemas, Power BI star models, and decision-ready Python dashboards. From standardizing PSA-CBMS records for 28,873 municipal residents to auditing 308,946 e-commerce fulfillment records, I focus on data integrity first and measurable operational decisions second.
+I turn messy municipal, e-commerce, and enterprise ERP datasets into auditable PostgreSQL schemas, Power BI star models, and decision-ready Python dashboards. From standardizing PSA-CBMS records for **28,873 municipal residents** to auditing **308,946 e-commerce fulfillment records**, I focus on data integrity first and measurable operational decisions second.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3" width="100%"/>
 
@@ -171,8 +171,9 @@ Long-term, I want to work at the intersection of **public sector analytics**, **
 
 * **The Problem:** Unreconciled order, inventory, and return logs obscured true gross profit and masked high-return product categories across **$2.72M in sales**.
 * **What I Built & Audited:** Engineered a **6-table Power BI star schema** using Power Query and **6 validated DAX KPIs**, auditing **308,946 inventory/order records** and **35,065 timestamp anomalies** to flag return outliers (**30.8%**) and cancellation drivers.
+* **Deliverables:** Interactive Power BI report, 6-layer BI architecture blueprint, technical audit report, and executive slide deck.
 
-`Power BI` · `DAX` · `Power Query` · `Star-Schema Modeling` · `Data Auditing`
+`Power BI` · `DAX` · `Power Query` · `Star-Schema Modeling` · `Data Auditing` · [![View Repo](https://img.shields.io/badge/Repository-GitHub-1E1B4B?style=flat-square&logo=github)](https://github.com/ebenezerdanila-lgtm/ecommerce-performance-powerbi)
 
 ---
 
@@ -180,9 +181,10 @@ Long-term, I want to work at the intersection of **public sector analytics**, **
 ![Status](https://img.shields.io/badge/Status-Completed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Project%20%26%20ERP%20Operations%20Lead-312E81?style=flat-square)
 
 * **The Problem:** Disconnected sales orders, warehouse stock movements, and accounting ledgers create reconciliation delays in wholesale distribution.
-* **What I Configured:** Led end-to-end configuration of **Sales, Accounting & Finance, HR, and Supply Chain & Inventory** modules in **Flectra ERP**—managing **15 B2B accounts, 26 SKUs, 25 employees, a 104-account Chart of Accounts, and ₱24,116.00** in simulated monthly revenue.
+* **What I Configured:** Led end-to-end configuration of **Sales, Accounting & Finance, HR, and Supply Chain & Inventory** modules in **Flectra ERP**—managing **15 B2B accounts, 26 SKUs, 25 employees, a 104-account Chart of Accounts, ₱44,709.00 in 3-way matched POs, and ₱24,116.00** in simulated monthly revenue.
+* **Deliverables:** Full 36-page Flectra ERP system documentation, live end-to-end quote-to-cash & procure-to-pay audit, and executive deck.
 
-`Flectra ERP` · `Business Process Integration` · `Accounting & Inventory Workflows`
+`Flectra ERP` · `Business Process Integration` · `Accounting & Inventory Workflows` · [![View Repo](https://img.shields.io/badge/Repository-GitHub-1E1B4B?style=flat-square&logo=github)](https://github.com/ebenezerdanila-lgtm/katinda-flectra-erp-simulation)
 
 ---
 
@@ -203,9 +205,25 @@ Interactive Streamlit dashboard tracking energy transition trends across **152 n
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/ebenezerdanila-lgtm/Global-Sustainable-Energy-SDG-7-Progress-Dashboard) [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-4F46E5?style=for-the-badge&logo=streamlit&logoColor=white)](https://life-expectancy-dashboard-lzo8leacaaruw42k5kfbkn.streamlit.app/)
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3](https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3" width="100%"/>
 
-## 📊 `05` · GitHub Activity
+---
+
+## 🏅 `05` · Credentials & Academic Recognition
+
+| Credential / Recognition | Issuing Organization | Date |
+| :--- | :--- | :---: |
+| **Data Science Essentials with Python** | Cisco Networking Academy & DICT-ITU DTC Initiative | Jul 2026 |
+| **Introduction to Data Science** | Cisco Networking Academy & DICT-ITU DTC Initiative | Aug 2024 |
+| **Silver Medalist (Academic Honors)** | West Visayas State University – CICT | AY 2024–2025 |
+| **Best in Pitch & Marketing Committee** | SPARK Hub – WVSU-BINHI Technology Business Incubator | Feb 2025 |
+| **Operations Coordinator — LEVEL UP Cybersecurity Webinar** | West Visayas State University – CICT | Sep 2026 |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3" width="100%"/>
+
+---
+
+## 📊 `06` · GitHub Activity
 
 <div align="center">
 
@@ -232,7 +250,7 @@ Interactive Streamlit dashboard tracking energy transition trends across **152 n
 
 ---
 
-## 💡 `06` · Professional Strengths
+## 💡 `07` · Professional Strengths
 
 <table>
 <tr>
@@ -273,7 +291,7 @@ Took ownership of system components, contributed proactively, and pushed deliver
 
 ---
 
-## 🌙 `07` · Beyond the Code
+## 🌙 `08` · Beyond the Code
 
 I believe the best analysts are curious people first.
 
@@ -290,7 +308,7 @@ I believe the best analysts are curious people first.
 
 ---
 
-## 🌐 `08` · Connect With Me
+## 🌐 `09` · Connect With Me
 
 <div align="center">
 
