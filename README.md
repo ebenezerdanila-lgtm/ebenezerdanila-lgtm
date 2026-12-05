@@ -14,13 +14,13 @@
 
 ```python
 class Benz:
-    name       = "Ebenezer C. Danila"
-    role       = "BSIS Student | Business Analytics Major"
+    name = "Ebenezer C. Danila"
+    role = "4th-Year BSIS Student | Major in Business Analytics (Silver Medalist)"
     university = "West Visayas State University – CICT"
-    location   = "Iloilo City, Philippines"
-    focus      = ["Data Analytics", "Geospatial Systems", "Business Intelligence"]
-    thesis     = "LGU-SDSS — Spatial Decision Support Information System"
-    currently  = "50% defense done → re-defense incoming 🔥"
+    location = "Iloilo City, Philippines"
+    focus = ["Data & Business Analytics", "Power BI & SQL", "Enterprise ERP Workflows"]
+    thesis = "LGU-SDSS — Spatial Decision Support System (Defended)"
+    availability = "486-Hr Data Analytics Internship (Jan 6 – Apr 16, 2027)"
 ```
 
 I work at the intersection of **data, systems, and human decisions** — where raw numbers stop being abstract and start being useful. I care about building things that actually matter: systems grounded in rigor, insights that move people to act, and analyses that hold up to scrutiny.
