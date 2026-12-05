@@ -167,10 +167,10 @@ Long-term, I want to work at the intersection of **public sector analytics**, **
 ---
 
 ### 📊 2. E-Commerce Sales, Inventory & Fulfillment Performance BI Solution
-![Status](https://img.shields.io/badge/Status-Completed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-BI%20%26%20Data%20Modeling%20Lead-312E81?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-BI%2C%20KPI%20%26%20Data%20Modeling%20Lead-312E81?style=flat-square)
 
 * **The Problem:** Unreconciled order, inventory, and return logs obscured true gross profit and masked high-return product categories across **$2.72M in sales**.
-* **What I Built & Audited:** Engineered a **6-table Power BI star schema** using Power Query and **6 validated DAX KPIs**, auditing **308,946 inventory/order records** and **35,065 timestamp anomalies** to flag return outliers (**30.8%**) and cancellation drivers.
+* **What I Built & Audited:** Co-engineered a **6-table Power BI star schema** and architected **6 validated DAX KPIs**, auditing **308,946 unsold inventory records** and **35,065 timestamp anomalies** to isolate return outliers (**30.8%**) and fulfillment bottlenecks.
 * **Deliverables:** Interactive Power BI report, 6-layer BI architecture blueprint, technical audit report, and executive slide deck.
 
 `Power BI` · `DAX` · `Power Query` · `Star-Schema Modeling` · `Data Auditing` · [![View Repo](https://img.shields.io/badge/Repository-GitHub-1E1B4B?style=flat-square&logo=github)](https://github.com/ebenezerdanila-lgtm/ecommerce-performance-powerbi)
