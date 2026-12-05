@@ -293,7 +293,7 @@ I believe the best analysts are curious people first.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-ebenezerdanila--lgtm-0D0D1F?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=1E1B4B)](https://github.com/ebenezerdanila-lgtm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ebenezer%20Danila-0D0D1F?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=1E1B4B)](https://www.linkedin.com/in/ebenezer-danila/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ebenezer%20C.%20Danila-0D0D1F?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=1E1B4B)](https://www.linkedin.com/in/danila-ebenezer-c-8a2296427)
 [![WVSU Mail](https://img.shields.io/badge/WVSU%20Mail-ebenezer.danila-0D0D1F?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=1E1B4B)](mailto:ebenezer.danila@wvsu.edu.ph)
 [![Gmail](https://img.shields.io/badge/Gmail-danila.ebenezer-0D0D1F?style=for-the-badge&logo=gmail&logoColor=C4B5FD&labelColor=1E1B4B)](mailto:danila.ebenezer@gmail.com)
 
