@@ -23,9 +23,7 @@ class Benz:
     availability = "486-Hr Data Analytics Internship (Jan 6 – Apr 16, 2027)"
 ```
 
-I work at the intersection of **data, systems, and human decisions** — where raw numbers stop being abstract and start being useful. I care about building things that actually matter: systems grounded in rigor, insights that move people to act, and analyses that hold up to scrutiny.
-
-Currently co-developing **LGU-SDSS** — a geospatial decision support system for LGU planners built on real PSA-CBMS household data. The most meaningful project I've built so far.
+I turn messy municipal, e-commerce, and enterprise ERP datasets into auditable PostgreSQL schemas, Power BI star models, and decision-ready Python dashboards. From standardizing PSA-CBMS records for 28,873 municipal residents to auditing 308,946 e-commerce fulfillment records, I focus on data integrity first and measurable operational decisions second.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3" width="100%"/>
 
@@ -155,78 +153,55 @@ Long-term, I want to work at the intersection of **public sector analytics**, **
 
 ---
 
-## 🗂️ `04` · Featured Projects
+## 🗂️ `04` · Featured Case Studies & Projects
 
-### 🌐 LGU-SDSS — Spatial Decision Support Information System
-![Status](https://img.shields.io/badge/Status-In%20Progress-0D0D1F?style=flat-square&labelColor=1E1B4B) ![Role](https://img.shields.io/badge/Role-Co--Developer-4F46E5?style=flat-square) ![Type](https://img.shields.io/badge/Type-Undergraduate%20Thesis-312E81?style=flat-square)
+### 🌐 1. LGU-SDSS — Spatial Decision Support System
+![Status](https://img.shields.io/badge/Status-Defended%20Thesis-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Data%20Preparation%20%26%20Research%20Lead-312E81?style=flat-square)
 
-A full-stack **geospatial decision support system** for Local Government Unit planners. Integrates PSA-CBMS household-level data to visualize **family vulnerability**, detect **kinship networks** via consanguinity matching, and map **poverty pockets** across barangays using interactive Leaflet maps.
+* **The Problem:** Local disaster and planning offices relied on fragmented Philippine Statistics Authority (PSA) CBMS spreadsheets that prevented barangay-level vulnerability targeting.
+* **What I Engineered:** Cleaned and standardized raw CBMS datasets across **24 barangays (28,873 residents; 7,253 households)** into a unified **PostgreSQL** relational schema powering a **13-indicator Social Vulnerability Index (SVI)**, Barangay Capacity scoring, and k-modes clustering (`k = 5`).
+* **Validation & Impact:** Translated MPDO and MDRRMO stakeholder consultations into system workflows validated against **ISO/IEC 25010** and **TAM** benchmarks (**4.64/5.00 mean; 24/24 tasks completed**).
 
-| Layer | Technology |
-|---|---|
-| 🖥️ Frontend | React.js · Leaflet.js |
-| ⚙️ Backend | Python Flask · SQLAlchemy |
-| 🗄️ Database | PostgreSQL · PostGIS |
-| 📊 Analytics | NetworkX · MCDA Vulnerability Weighting |
-| 📐 Framework | ARUP City Resilience · HLURB Guidelines |
+`PostgreSQL` · `SQL` · `Python (Pandas)` · `Requirements Analysis` · `ISO/IEC 25010 & TAM` · [![View Repo](https://img.shields.io/badge/Repository-GitHub-1E1B4B?style=flat-square&logo=github)](https://github.com/borkangole/LGU-SDSS)
 
 ---
 
-### 🌍 Global Sustainable Energy & SDG 7 Progress Dashboard
-![Status](https://img.shields.io/badge/Status-Deployed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Co--Developer-6D28D9?style=flat-square) ![Type](https://img.shields.io/badge/Type-Group%20Academic%20Project-312E81?style=flat-square)
+### 📊 2. E-Commerce Sales, Inventory & Fulfillment Performance BI Solution
+![Status](https://img.shields.io/badge/Status-Completed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-BI%20%26%20Data%20Modeling%20Lead-312E81?style=flat-square)
 
-An interactive **data analytics dashboard** tracking global energy transition trends across 152 nations (2000–2020), built in support of the UN Sustainable Development Goal 7 — *Affordable and Clean Energy*. Quantifies the **"Decarbonization Paradox"** and maps persistent electricity access equity gaps.
+* **The Problem:** Unreconciled order, inventory, and return logs obscured true gross profit and masked high-return product categories across **$2.72M in sales**.
+* **What I Built & Audited:** Engineered a **6-table Power BI star schema** using Power Query and **6 validated DAX KPIs**, auditing **308,946 inventory/order records** and **35,065 timestamp anomalies** to flag return outliers (**30.8%**) and cancellation drivers.
 
-| Layer | Technology |
-|---|---|
-| 🖥️ Framework | Streamlit · Custom "Deep Forest" UI |
-| 📊 Visualizations | Folium · Plotly Sunburst · Tornado Charts · Heatmaps |
-| 🗄️ Data | Kaggle — Global Sustainable Energy Dataset (152 nations) |
-| 🚀 Deployment | Streamlit Community Cloud |
+`Power BI` · `DAX` · `Power Query` · `Star-Schema Modeling` · `Data Auditing`
 
-**Group Members:** Ebenezer C. Danila · Fara Lorraine Jaboneta · Erden Jhed Teope
+---
+
+### 🏢 3. KaTinda — B2B Wholesale ERP Simulation
+![Status](https://img.shields.io/badge/Status-Completed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Project%20%26%20ERP%20Operations%20Lead-312E81?style=flat-square)
+
+* **The Problem:** Disconnected sales orders, warehouse stock movements, and accounting ledgers create reconciliation delays in wholesale distribution.
+* **What I Configured:** Led end-to-end configuration of **Sales, Accounting & Finance, HR, and Supply Chain & Inventory** modules in **Flectra ERP**—managing **15 B2B accounts, 26 SKUs, 25 employees, a 104-account Chart of Accounts, and ₱24,116.00** in simulated monthly revenue.
+
+`Flectra ERP` · `Business Process Integration` · `Accounting & Inventory Workflows`
+
+---
+
+### 📈 4. SDG 2: Child Stunting & Food Security Analytics Dashboard
+![Status](https://img.shields.io/badge/Status-Solo%20Project-4F46E5?style=flat-square) ![Tools](https://img.shields.io/badge/Stack-Python%20·%20Statsmodels%20·%20Streamlit%20·%20D3.js-312E81?style=flat-square)
+
+* **The Problem:** Identifying which socioeconomic, dietary, and sanitation indicators significantly drive global child stunting across multi-decade panel records.
+* **What I Built:** Merged **7 WHO, FAO, and World Bank panel datasets (2000–2022)** into a 9-section **Streamlit** app featuring **HC3 heteroskedasticity-consistent OLS regression ($R^2 = 0.795$)**, live policy prediction sliders, and an animated **D3.js / TopoJSON** world choropleth map.
+
+`Python (Pandas, Statsmodels, Plotly)` · `Streamlit` · `D3.js` · `Econometric Modeling` · [![View Repo](https://img.shields.io/badge/Repository-GitHub-1E1B4B?style=flat-square&logo=github)](https://github.com/ebenezerdanila-lgtm/sdg2-child-stunting-dashboard)
+
+---
+
+### 🌍 5. Global Sustainable Energy & SDG 7 Progress Dashboard
+![Status](https://img.shields.io/badge/Status-Deployed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Co--Developer-312E81?style=flat-square)
+
+Interactive Streamlit dashboard tracking energy transition trends across **152 nations (2000–2020)**, quantifying the **"Decarbonization Paradox"** and electricity access equity gaps via Folium choropleths and Plotly visualizations.
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/ebenezerdanila-lgtm/Global-Sustainable-Energy-SDG-7-Progress-Dashboard) [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-4F46E5?style=for-the-badge&logo=streamlit&logoColor=white)](https://life-expectancy-dashboard-lzo8leacaaruw42k5kfbkn.streamlit.app/)
-
----
-
-### 📈 Credit Risk Scoring & Robust Regression Analysis
-![Type](https://img.shields.io/badge/Type-Academic%20Project-1E1B4B?style=flat-square) ![Tools](https://img.shields.io/badge/Tools-Python%20·%20Scikit--learn-4F46E5?style=flat-square)
-
-Applied **multiple and robust regression** to model credit risk scores from financial datasets. Full assumption checking — linearity, normality, homoscedasticity — with residual diagnostics and model evaluation.
-
-`Feature Engineering` · `Model Evaluation` · `Statistical Assumption Testing`
-
----
-
-### 🔗 Correlation Analysis — Radio Ads vs Sales / Review Hours vs Grades
-![Type](https://img.shields.io/badge/Type-Academic%20Project-1E1B4B?style=flat-square) ![Tools](https://img.shields.io/badge/Tools-Python%20·%20SciPy%20·%20Seaborn-4F46E5?style=flat-square)
-
-Rigorous **multi-method correlation analysis** using Pearson, Spearman, and Kendall's Tau-b on real-world datasets. Full normality and linearity checks with significance interpretation.
-
-`Hypothesis Testing` · `Distribution Checking` · `Statistical Storytelling`
-
----
-
-### 🧹 Data Cleaning Projects
-![Type](https://img.shields.io/badge/Type-Academic%20Project-1E1B4B?style=flat-square) ![Tools](https://img.shields.io/badge/Tools-Python%20·%20Pandas-4F46E5?style=flat-square)
-
-Resolved complex data quality issues — **missing values**, **negative entries**, **invalid date ranges**, **inconsistent payment statuses** — producing clean, audit-ready outputs.
-
-`Data Wrangling` · `Data Integrity` · `Pandas Pipelines`
-
----
-
-### 📊 Descriptive Analytics Series
-![Type](https://img.shields.io/badge/Type-Academic%20Project-1E1B4B?style=flat-square) ![Tools](https://img.shields.io/badge/Tools-Python%20·%20Pandas%20·%20researchpy-4F46E5?style=flat-square)
-
-EDA across sleep patterns, job satisfaction, and employee performance datasets. Normality checks, grouped descriptives, frequency distributions — strict **EDA-first philosophy**.
-
-`EDA` · `Grouped Analysis` · `Statistical Reporting`
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3" width="100%"/>
-
----
 
 ## 📊 `05` · GitHub Activity
 
