@@ -203,6 +203,8 @@ Interactive Streamlit dashboard tracking energy transition trends across **152 n
 
 [![View Repo](https://img.shields.io/badge/View%20Repository-GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/ebenezerdanila-lgtm/Global-Sustainable-Energy-SDG-7-Progress-Dashboard) [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-4F46E5?style=for-the-badge&logo=streamlit&logoColor=white)](https://life-expectancy-dashboard-lzo8leacaaruw42k5kfbkn.streamlit.app/)
 
+<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3](https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3)" width="100%"/>
+
 ## 📊 `05` · GitHub Activity
 
 <div align="center">
@@ -293,7 +295,7 @@ I believe the best analysts are curious people first.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-ebenezerdanila--lgtm-0D0D1F?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=1E1B4B)](https://github.com/ebenezerdanila-lgtm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ebenezer%20C.%20Danila-0D0D1F?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=1E1B4B)](https://www.linkedin.com/in/danila-ebenezer-c-8a2296427)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ebenezer%20C.%20Danila-0D0D1F?style=for-the-badge&logo=linkedin&logoColor=C4B5FD&labelColor=1E1B4B)](https://www.linkedin.com/in/ebenezer-danila-8a2296427)
 [![WVSU Mail](https://img.shields.io/badge/WVSU%20Mail-ebenezer.danila-0D0D1F?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=1E1B4B)](mailto:ebenezer.danila@wvsu.edu.ph)
 [![Gmail](https://img.shields.io/badge/Gmail-danila.ebenezer-0D0D1F?style=for-the-badge&logo=gmail&logoColor=C4B5FD&labelColor=1E1B4B)](mailto:danila.ebenezer@gmail.com)
 
