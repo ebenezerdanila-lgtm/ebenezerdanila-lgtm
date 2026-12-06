@@ -198,12 +198,13 @@ Long-term, I want to work at the intersection of **public sector analytics**, **
 
 ---
 
-### 🌍 5. Global Sustainable Energy & SDG 7 Progress Dashboard
-![Status](https://img.shields.io/badge/Status-Deployed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Co--Developer-312E81?style=flat-square)
+### 🐾 5. FurEverHome — Pet Adoption System
+![Status](https://img.shields.io/badge/Status-Completed-4F46E5?style=flat-square) ![Role](https://img.shields.io/badge/Role-Backend%20Developer-312E81?style=flat-square)
 
-Interactive Streamlit dashboard tracking energy transition trends across **152 nations (2000–2020)**, quantifying the **"Decarbonization Paradox"** and electricity access equity gaps via Folium choropleths and Plotly visualizations.
+* **The Problem:** Manual pet adoption tracking fragmented pet listings, adopter applications, and approval workflows.
+* **What I Built:** Engineered the **Firebase** backend architecture—structuring database collections, authentication, and real-time application status tracking for the team's Software Engineering platform.
 
-[![View Repo](https://img.shields.io/badge/View%20Repository-GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/ebenezerdanila-lgtm/Global-Sustainable-Energy-SDG-7-Progress-Dashboard) [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-4F46E5?style=for-the-badge&logo=streamlit&logoColor=white)](https://life-expectancy-dashboard-lzo8leacaaruw42k5kfbkn.streamlit.app/)
+`Firebase` · `JavaScript` · `HTML5` · `CSS3` · `Git & GitHub` · [![View Repo](https://img.shields.io/badge/Repository-GitHub-1E1B4B?style=flat-square&logo=github)](https://github.com/nashervinesiaton/Pet-Adoption-Management-System)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D1F,100:4F46E5&height=3" width="100%"/>
 
@@ -213,6 +214,7 @@ Interactive Streamlit dashboard tracking energy transition trends across **152 n
 
 | Credential / Recognition | Issuing Organization | Date |
 | :--- | :--- | :---: |
+| **Career Service Professional Eligibility** | Civil Service Commission (CSC) | Oct 2024 |
 | **Data Science Essentials with Python** | Cisco Networking Academy & DICT-ITU DTC Initiative | Jul 2026 |
 | **Introduction to Data Science** | Cisco Networking Academy & DICT-ITU DTC Initiative | Aug 2024 |
 | **Silver Medalist (Academic Honors)** | West Visayas State University – CICT | AY 2024–2025 |
